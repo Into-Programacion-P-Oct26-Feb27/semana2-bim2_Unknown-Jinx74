@@ -20,6 +20,7 @@ public class Ejemplo042 {
         // arreglo de tipo entero
         // int[] arreglo1 = new int[5];
         int suma = 0;
+        double promedio;
         int[] arreglo1 = {1000, 1, 2, 2000, 300};
         String acumulador = "";
         // System.out.println(arreglo1.length);
@@ -30,9 +31,9 @@ public class Ejemplo042 {
                     + "con valor %d\n",
                     acumulador, i, arreglo1[i]);
         }
-        int promedio = suma / arreglo1.length;
+        promedio = (double) suma / arreglo1.length;
         acumulador = String.format("%sLa suma total es: %d\n"
-                + "El promedio es: %d",
+                + "El promedio es: %.2f",
                 acumulador, suma, promedio);
         System.out.printf("%s\n",
                 acumulador);
